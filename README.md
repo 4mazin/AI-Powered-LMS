@@ -76,7 +76,7 @@ cd Graduation-Project
 2️⃣ Install dependencies: 
 pip install -r requirements.txt
 
-3️⃣ Open Terminal start the API: 
+3️⃣ Open Terminal and start the API: 
 uvicorn main:app --host 127.0.0.1 --port 8000 --reload
 
 4️⃣ Open index.html and go live then test the end points
