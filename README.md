@@ -73,12 +73,10 @@ Given a list of enrolled courses, the system uses SBERT embeddings to recommend 
 git clone https://github.com/4mazin/GP_Recommendation_System.git
 cd Graduation-Project
 
-2️⃣ Install dependencies
-
+2️⃣ Install dependencies: 
 pip install -r requirements.txt
 
-3️⃣ Start the API
-
+3️⃣ Open Terminal start the API: 
 uvicorn main:app --host 127.0.0.1 --port 8000 --reload
 
 4️⃣ Open index.html and go live then test the end points
